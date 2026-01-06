@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Reset some default spacing */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: beige;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    color: #2b2b2b;
+    line-height: 1.6;
+}
+
+/* Page layout */
+body {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* Headings */
+h1, h2 {
+    color: darkred;
+    letter-spacing: 1px;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    margin-top: 40px;
+    font-size: 1.6rem;
+}
+
+/* Add infinity sign beside connect */
+h2:last-of-type::after {
+    content: " ∞";
+    font-size: 1.4rem;
+    color: darkred;
+}
+
+/* Paragraph */
+p {
+    font-size: 1.05rem;
+    max-width: 700px;
+}
+
+/* Horizontal line */
+hr {
+    border: none;
+    height: 1px;
+    background-color: darkred;
+    margin: 20px 0;
+}
+
+/* Links */
+a {
+    color: darkred;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Project links spacing */
+h2 + a {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* Images */
+img {
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* Connect image */
+h2 + a img {
+    transition: transform 0.3s ease;
+}
+
+h2 + a img:hover {
+    transform: scale(1.05);
+}
+
+    </style>
+</head>
+<body>
+    <h1>Tej's Portfolio</h1>
+    <hr>
+    <p>Hi, I’m Tej — a curious builder who learns by creating, breaking, and rebuilding.<br> This is my space to share what I’m working on, what I’m learning, and the ideas that excite me.</p><br>
+    <h2>About</h2>
+    <a href="aboutpage.html"><img src="tk.jpeg" height="400"/></a><br>
+
+<h2>Projects</h2>
+<a href="https://jupidaddy.vercel.app/">jupidaddy</a> Trade on Jupiter with human language, not commands.<br>
+<a href="https://buffalu.vercel.app/">Buffalu</a> — Proof-of-Location Protocol ↗ Buffalu is a decentralized Proof-of-Location protocol on Solana that turns IPs into verified on-chain coordinates for secure, spoof-proof location data.<br>
+<a href="https://cyberdrift.vercel.app/">Cyberdrift</a> Cyberpunk themed drifting game.<br>
+<a href="https://github.com/Evadshell/GitGraphium">GitGraphium</a> GitGraphium is an AI-powered assistant that maps GitHub repos into graph structures, letting users query and explore codebases naturally.<br>
+<h2>connect</h2>
+<a href="connect.html
+"><img src="connect1.jpg" height="100"/></a>
+
+</body>
+</html>
